@@ -1,3 +1,11 @@
-# Unit 1 - Introduction to Python
-My name is Amon. I just started learning Python.
-I learned what Python is - a language we use to tell the computer what to do. My first code was Hello World. This is where my journey starts.
+# Unit 1 - Introduction % Setup
+
+Python is a language we use to talk to a computer.
+We write instructions in English-like words, and the computer follows them.
+
+What I learned:
+-What Python is and why I need it
+-How to write a file like hello.py and run it
+-Common mistakes people do is forgetting quotes around text.
+
+My first code was Hello World.
