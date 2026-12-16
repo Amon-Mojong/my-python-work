@@ -4,7 +4,7 @@ A variable is simply a label pointing to a value stored in memory.
 
 Its simply a labelled box where you store something; You give it a name and put a value inside.
 
-The = sign does NOT meanequal like in maths. It means 'put this value inside this box'.
+The = sign does NOT mean equal like in maths. It means 'put this value inside this box'.
 
 Data types I learned:
 * int = whole number, like 23
